@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "1ec32648a126dabe",
+        "id": "7b8044ecc9465d80",
         "type": "tabs",
         "children": [
           {
-            "id": "399965714d5701a3",
+            "id": "96bdfa4478c58a6c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "饥饿权，是健康领域的基本人权/0 - 封面/饥饿权，是健康领域的基本人权！.md",
+                "file": "饥饿权，是健康领域的基本人权/第二章 从健康的底层逻辑到饥饿权/思想实验一，人体的物质进出动态平衡原则.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "饥饿权，是健康领域的基本人权！"
+              "title": "思想实验一，人体的物质进出动态平衡原则"
             }
           }
         ]
@@ -44,7 +44,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false,
+                "autoReveal": true,
                 "showSearch": false,
                 "searchQuery": ""
               },
@@ -191,8 +191,9 @@
       "bases:新建数据库": false
     }
   },
-  "active": "399965714d5701a3",
+  "active": "96bdfa4478c58a6c",
   "lastOpenFiles": [
+    "饥饿权，是健康领域的基本人权/0 - 封面/饥饿权，是健康领域的基本人权！.md",
     "饥饿权，是健康领域的基本人权/第二章 从健康的底层逻辑到饥饿权/思想实验三，碳水第一性原则.md",
     "Pasted image 20261223230004.png",
     "Pasted image 20261223225651.png",
@@ -219,7 +220,6 @@
     "饥饿权，是健康领域的基本人权/第一章 从久坐不动者的个人视角看代谢",
     "饥饿权，是健康领域的基本人权/1 - 写在前面的话/c - 关于AI.md",
     "饥饿权，是健康领域的基本人权/1 - 写在前面的话/d - 关于目标读者.md",
-    "饥饿权，是健康领域的基本人权/0 - 封面/饥饿权，是健康领域的基本人权！.md",
     "饥饿权，是健康领域的基本人权/a - 封面.md",
     "饥饿权，是健康领域的基本人权/1 - 封面/未命名.canvas",
     "饥饿权，是健康领域的基本人权/0 - 封面",
