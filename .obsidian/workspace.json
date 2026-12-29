@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "e02e4ebb185a5fa1",
+        "id": "d2b75bf5fddbe617",
         "type": "tabs",
         "children": [
           {
-            "id": "2727ce628209e037",
+            "id": "76cc58194459b8a7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "饥饿权，是健康领域的基本人权/1 - 写在前面的话/b - 关于饥饿权和人权.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "b - 关于饥饿权和人权"
+              "title": "新标签页"
             }
           }
         ]
@@ -86,7 +79,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346
+    "width": 445.5
   },
   "right": {
     "id": "590d46b00dd9f430",
@@ -102,7 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.en.md",
+                "file": "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验7，“饥饿”是“就餐”的交通信号灯.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -112,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "反向链接"
             }
           },
           {
@@ -121,12 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.en.md",
+                "file": "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./2 - 第一章 从久坐不动者的个人视角看代谢/一，久坐不动者的“代谢”到底乱在哪里.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "出链"
             }
           },
           {
@@ -191,53 +184,53 @@
       "bases:新建数据库": false
     }
   },
-  "active": "2727ce628209e037",
+  "active": "76cc58194459b8a7",
   "lastOpenFiles": [
-    "饥饿权，是健康领域的基本人权/1 - 写在前面的话/a - 关于这个题目.md",
-    "饥饿权，是健康领域的基本人权/1 - 写在前面的话/b - 关于饥饿权和人权.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/goldendict.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/windows 10 系统在使用了高分辨率显示器后， 系统界面字体显得非常小，请推荐解决方法。.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/obsidian里实现表格功能的最简单方法.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/git相关本地写作工具推荐.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/debian host+debian guest客机主机共享文件夹.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/debian + xfce 更换系统语言.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/debian + xfce 如何安装虚拟打印机.md",
-    "饥饿权，是健康领域的基本人权/最后 - it/debian + xfce 如何修复apt.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/司美格鲁泰之利与弊.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/医疗服务太重要，所以不能完全交给医生们。.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/营养处方.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/糖糖糖.md",
-    "README.en.md",
-    "饥饿权，是健康领域的基本人权/2 - 第一章 从久坐不动者的个人视角看代谢/一，久坐不动者的“代谢”到底乱在哪里.md",
-    "assets/Pasted image 20261226090218.png",
-    "assets/Pasted image 20261224142141.png",
-    "assets/Pasted image 20261224142234.png",
-    "饥饿权，是健康领域的基本人权/2 - 第一章 从久坐不动者的个人视角看代谢/a - 章首引言.md",
-    "饥饿权，是健康领域的基本人权/0 - 封面/饥饿权，是健康领域的基本人权！.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface/b - 为什么会有这个项目 Why was this project created.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验2，人体的能量摄入和消耗动态平衡原则.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验4，从代谢的角度重新定义“营养”.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验7，“饥饿”是“就餐”的交通信号灯.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验6，饥饿是一种生理状态而非疾病.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验5，水代谢的“量出制入”原则.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验3，碳水第一性原则.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验1，人体的物质进出动态平衡原则.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验9，让细胞吃饱比让自己吃饱更重要.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/思想实验8，从代谢的角度重构饥饿概念并分类.md",
+    "assets/Pasted image 20261229203601.png",
     "1 - 范例.md",
-    "饥饿权，是健康领域的基本人权/2 - 第一章 从久坐不动者的个人视角看代谢/二，久坐不动者对糖尿病诊疗中代谢相关的理解.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/营养学要求.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/焦虑茶.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/“兔肉饥饿症”或“蛋白质中毒”.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/国内外常用的膳食纤维补充剂.md",
-    "饥饿权，是健康领域的基本人权/9 - 小记/“褪黑素”及其名称.md",
-    "assets/Pasted image 20261225123008.png",
-    "assets/Pasted image 20261225122940.png",
-    "assets/Pasted image 20261225122914.png",
-    "饥饿权，是健康领域的基本人权/9 - 小记/请详细介绍蛋白质杠杆假说.md",
-    "assets/Pasted image 20261225122746.png",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./2 - 第一章 从久坐不动者的个人视角看代谢/一，久坐不动者的“代谢”到底乱在哪里.md",
+    "assets/Pasted image 20261224143213.png",
+    "assets/Pasted image 20261224143309.png",
+    "assets/Pasted image 20261224143444.png",
     "assets/Pasted image 20261225112136.png",
-    "assets/Pasted image 20261224143007.png",
-    "assets/Pasted image 20261224143036.png",
-    "饥饿权，是健康领域的基本人权/9 - 小记",
-    "饥饿权，是健康领域的基本人权/最后 - it",
+    "assets/Pasted image 20261225122746.png",
+    "assets/Pasted image 20261226090218.png",
+    "assets/Pasted image 20261229193309.png",
+    "assets/Pasted image 20261229194021.png",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./9 - 小记/人体水代谢中“每日水周转量”的含义和推导计算方法.md",
+    "assets/Pasted image 20261225123008.png",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权/a - 章首引言.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./2 - 第一章 从久坐不动者的个人视角看代谢/二，久坐不动者对糖尿病诊疗中代谢相关的理解.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./2 - 第一章 从久坐不动者的个人视角看代谢/a - 章首引言.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface/e - 免责声明.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface/d - 关于目标读者.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface/c - 关于AI.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface/a - 关于这个题目 About the topic.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./0 - 封面 Cover/饥饿权，是健康领域首要的基本人权！The right to hunger is, in the health field, the primary basic human rights..md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./9 - 小记/营养学要求.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./最后 - it/git相关本地写作工具推荐.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./9 - 小记/医疗服务太重要，所以不能完全交给医生们。.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./最后 - it/debian + xfce 如何修复apt.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./最后 - it/debian + xfce 如何安装虚拟打印机.md",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./9 - 小记",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./最后 - it",
     "assets",
-    "饥饿权，是健康领域的基本人权/3 - 第二章 从健康的底层逻辑到饥饿权",
-    "饥饿权，是健康领域的基本人权/2 - 第一章 从久坐不动者的个人视角看代谢",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./3 - 第二章 从健康的底层逻辑到饥饿权",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./2 - 第一章 从久坐不动者的个人视角看代谢",
     "饥饿权，是健康领域的基本人权/1 - 封面/未命名.canvas",
-    "饥饿权，是健康领域的基本人权/0 - 封面",
-    "饥饿权，是健康领域的基本人权",
-    "饥饿权，是健康领域的基本人权/1 - 写在前面的话",
-    "饥饿权，是健康领域的基本人权/1 - 写在前面的话"
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./0 - 封面 Cover",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights.",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface",
+    "饥饿权，是健康领域的基本人权！The right to hunger is, in the health field, the primary basic human rights./1 - 写在前面的话 Preface"
   ]
 }
